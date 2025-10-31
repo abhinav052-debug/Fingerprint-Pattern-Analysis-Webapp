@@ -1,0 +1,197 @@
+2025-09-16 16:20:15,496 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:20:15,499 INFO: TensorFlow model loaded successfully
+2025-09-16 16:36:34,728 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:36:34,733 INFO: TensorFlow model loaded successfully
+2025-09-16 16:37:33,664 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:37:33,669 INFO: TensorFlow model loaded successfully
+2025-09-16 16:40:20,332 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:40:20,337 INFO: TensorFlow model loaded successfully
+2025-09-16 16:40:20,353 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:40:20,354 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:41:18,665 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:41:18,669 INFO: TensorFlow model loaded successfully
+2025-09-16 16:41:18,683 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:41:18,683 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:42:48,324 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:42:48,330 INFO: TensorFlow model loaded successfully
+2025-09-16 16:42:48,345 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:42:48,345 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:43:42,498 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:43:42,501 INFO: TensorFlow model loaded successfully
+2025-09-16 16:43:42,513 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:43:42,513 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:45:51,961 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:45:51,965 INFO: TensorFlow model loaded successfully
+2025-09-16 16:45:51,994 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:45:51,994 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:45:51,999 INFO:  * Restarting with stat
+2025-09-16 16:45:57,460 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:45:57,467 INFO: TensorFlow model loaded successfully
+2025-09-16 16:45:57,474 WARNING:  * Debugger is active!
+2025-09-16 16:45:57,479 INFO:  * Debugger PIN: 662-051-191
+2025-09-16 16:47:52,589 INFO:  * Detected change in 'C:\\Users\\kowsh\\OneDrive\\Desktop\\ilu\\fingerprint-backend\\python-backend\\main.py', reloading
+2025-09-16 16:47:53,303 INFO:  * Restarting with stat
+2025-09-16 16:47:58,959 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:47:58,965 INFO: TensorFlow model loaded successfully
+2025-09-16 16:50:12,645 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:50:12,649 INFO: TensorFlow model loaded successfully
+2025-09-16 16:50:12,665 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:50:12,665 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:50:12,667 INFO:  * Restarting with stat
+2025-09-16 16:50:18,579 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:50:18,583 INFO: TensorFlow model loaded successfully
+2025-09-16 16:50:18,590 WARNING:  * Debugger is active!
+2025-09-16 16:50:18,594 INFO:  * Debugger PIN: 662-051-191
+2025-09-16 16:50:23,430 INFO: 127.0.0.1 - - [16/Sep/2025 16:50:23] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-16 16:50:23,487 INFO: 127.0.0.1 - - [16/Sep/2025 16:50:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 16:50:34,254 INFO: 127.0.0.1 - - [16/Sep/2025 16:50:34] "[33mGET /doc HTTP/1.1[0m" 404 -
+2025-09-16 16:50:38,891 INFO: 127.0.0.1 - - [16/Sep/2025 16:50:38] "[33mGET /doc HTTP/1.1[0m" 404 -
+2025-09-16 16:51:51,600 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:51:51,604 INFO: TensorFlow model loaded successfully
+2025-09-16 16:51:51,632 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:51:51,632 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:51:51,634 INFO:  * Restarting with stat
+2025-09-16 16:51:56,954 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:51:56,961 INFO: TensorFlow model loaded successfully
+2025-09-16 16:51:56,970 WARNING:  * Debugger is active!
+2025-09-16 16:51:56,976 INFO:  * Debugger PIN: 662-051-191
+2025-09-16 16:52:20,335 INFO: 127.0.0.1 - - [16/Sep/2025 16:52:20] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-16 16:52:20,448 INFO: 127.0.0.1 - - [16/Sep/2025 16:52:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-16 16:53:22,916 INFO: 127.0.0.1 - - [16/Sep/2025 16:53:22] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2025-09-16 16:53:34,517 INFO: 127.0.0.1 - - [16/Sep/2025 16:53:34] "[33mGET /analyze/docs HTTP/1.1[0m" 404 -
+2025-09-16 16:55:53,100 INFO:  * Detected change in 'C:\\Users\\kowsh\\OneDrive\\Desktop\\ilu\\fingerprint-backend\\python-backend\\main.py', reloading
+2025-09-16 16:55:53,906 INFO:  * Restarting with stat
+2025-09-16 16:56:13,965 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:56:13,972 INFO: TensorFlow model loaded successfully
+2025-09-16 16:56:14,007 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:56:14,008 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:56:14,012 INFO:  * Restarting with stat
+2025-09-16 16:56:19,118 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:56:19,123 INFO: TensorFlow model loaded successfully
+2025-09-16 16:56:19,132 WARNING:  * Debugger is active!
+2025-09-16 16:56:19,137 INFO:  * Debugger PIN: 662-051-191
+2025-09-16 16:57:02,830 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:57:02,834 INFO: TensorFlow model loaded successfully
+2025-09-16 16:57:02,858 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 16:57:02,858 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 16:57:02,860 INFO:  * Restarting with stat
+2025-09-16 16:57:08,097 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 16:57:08,101 INFO: TensorFlow model loaded successfully
+2025-09-16 16:57:08,107 WARNING:  * Debugger is active!
+2025-09-16 16:57:08,111 INFO:  * Debugger PIN: 662-051-191
+2025-09-16 17:02:38,169 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 17:02:38,174 INFO: TensorFlow model loaded successfully
+2025-09-16 17:02:38,204 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.25.183.17:5000
+2025-09-16 17:02:38,204 INFO: [33mPress CTRL+C to quit[0m
+2025-09-16 17:02:38,206 INFO:  * Restarting with stat
+2025-09-16 17:02:44,567 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-16 17:02:44,572 INFO: TensorFlow model loaded successfully
+2025-09-16 17:02:44,579 WARNING:  * Debugger is active!
+2025-09-16 17:02:44,583 INFO:  * Debugger PIN: 662-051-191
+2025-09-16 17:03:43,581 INFO: 127.0.0.1 - - [16/Sep/2025 17:03:43] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-16 17:04:08,196 INFO: 127.0.0.1 - - [16/Sep/2025 17:04:08] "[33mPOST /classify%0A HTTP/1.1[0m" 404 -
+2025-09-18 17:03:40,182 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-18 17:03:40,191 INFO: TensorFlow model loaded successfully
+2025-09-18 17:03:40,231 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.245.45.134:5000
+2025-09-18 17:03:40,232 INFO: [33mPress CTRL+C to quit[0m
+2025-09-18 17:03:40,236 INFO:  * Restarting with stat
+2025-09-18 17:03:47,691 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-18 17:03:47,699 INFO: TensorFlow model loaded successfully
+2025-09-18 17:03:47,708 WARNING:  * Debugger is active!
+2025-09-18 17:03:47,715 INFO:  * Debugger PIN: 978-966-548
+2025-09-18 17:08:01,167 INFO: 127.0.0.1 - - [18/Sep/2025 17:08:01] "[33mGET / HTTP/1.1[0m" 404 -
+2025-09-18 17:08:01,419 INFO: 127.0.0.1 - - [18/Sep/2025 17:08:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-09-18 17:08:38,316 INFO: 127.0.0.1 - - [18/Sep/2025 17:08:38] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2025-09-18 17:10:09,347 INFO: 127.0.0.1 - - [18/Sep/2025 17:10:09] "[31m[1mPOST /analyze HTTP/1.1[0m" 400 -
+2025-09-18 17:10:46,652 ERROR: Error in /analyze: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 57600, but received input with shape (1, 186624)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 1), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-09-18 17:10:46,653 INFO: 127.0.0.1 - - [18/Sep/2025 17:10:46] "[35m[1mPOST /analyze HTTP/1.1[0m" 500 -
+2025-09-18 17:14:47,227 INFO:  * Detected change in 'C:\\Users\\kowsh\\OneDrive\\Desktop\\ilu\\fingerprint-backend\\python-backend\\main.py', reloading
+2025-09-18 17:14:48,387 INFO:  * Restarting with stat
+2025-09-18 17:14:54,777 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-18 17:14:54,783 INFO: TensorFlow model loaded successfully
+2025-09-18 17:14:54,793 WARNING:  * Debugger is active!
+2025-09-18 17:14:54,798 INFO:  * Debugger PIN: 978-966-548
+2025-09-18 17:15:39,766 INFO:  * Detected change in 'C:\\Users\\kowsh\\OneDrive\\Desktop\\ilu\\fingerprint-backend\\python-backend\\main.py', reloading
+2025-09-18 17:15:40,532 INFO:  * Restarting with stat
+2025-09-18 17:15:46,395 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-18 17:15:46,399 INFO: TensorFlow model loaded successfully
+2025-09-18 17:15:46,406 WARNING:  * Debugger is active!
+2025-09-18 17:15:46,412 INFO:  * Debugger PIN: 978-966-548
+2025-09-18 17:15:47,647 ERROR: Error in /analyze: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 57600, but received input with shape (1, 186624)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 1), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-09-18 17:15:47,647 INFO: 127.0.0.1 - - [18/Sep/2025 17:15:47] "[35m[1mPOST /analyze HTTP/1.1[0m" 500 -
+2025-09-18 17:16:10,188 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-18 17:16:10,194 INFO: TensorFlow model loaded successfully
+2025-09-18 17:16:10,220 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.245.45.134:5000
+2025-09-18 17:16:10,220 INFO: [33mPress CTRL+C to quit[0m
+2025-09-18 17:16:10,222 INFO:  * Restarting with stat
+2025-09-18 17:16:14,892 WARNING: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-09-18 17:16:14,896 INFO: TensorFlow model loaded successfully
+2025-09-18 17:16:14,904 WARNING:  * Debugger is active!
+2025-09-18 17:16:14,909 INFO:  * Debugger PIN: 978-966-548
+2025-09-18 17:16:32,828 ERROR: Error in /analyze: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 57600, but received input with shape (1, 186624)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 1), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-09-18 17:16:32,830 INFO: 127.0.0.1 - - [18/Sep/2025 17:16:32] "[35m[1mPOST /analyze HTTP/1.1[0m" 500 -
+2025-09-18 17:16:52,931 INFO: 127.0.0.1 - - [18/Sep/2025 17:16:52] "[31m[1mGET /analyze HTTP/1.1[0m" 405 -
+2025-09-18 17:17:01,682 INFO: 127.0.0.1 - - [18/Sep/2025 17:17:01] "[33mGET /doc HTTP/1.1[0m" 404 -
+2025-09-18 17:17:09,951 INFO: 127.0.0.1 - - [18/Sep/2025 17:17:09] "[33mGET /doc HTTP/1.1[0m" 404 -
+2025-09-18 17:17:12,763 INFO: 127.0.0.1 - - [18/Sep/2025 17:17:12] "[33mGET /docs HTTP/1.1[0m" 404 -
+2025-09-18 17:17:23,224 INFO: 127.0.0.1 - - [18/Sep/2025 17:17:23] "[33mGET /docs HTTP/1.1[0m" 404 -
